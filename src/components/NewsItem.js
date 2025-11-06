@@ -1,4 +1,5 @@
-import React, { Component } from 'react'
+
+ import React, { Component } from 'react';
 
 export class NewsItem extends Component {
   render() {
@@ -6,33 +7,24 @@ export class NewsItem extends Component {
 
     return (
       <div className="my-3">
-        <div className="card shadow-sm border-0" style={{ width: "18rem", borderRadius: "12px" }}>
-          
-          {/* ✅ Fallback image added */}
+        <div className="card shadow-sm border-0" style={{ width: "", borderRadius: "12px" }}>
           <img
             src={imageUrl ? imageUrl : "https://via.placeholder.com/300x200?text=No+Image"}
             className="card-img-top"
             alt="news"
             style={{ height: "180px", objectFit: "cover", borderTopLeftRadius: "12px", borderTopRightRadius: "12px" }}
           />
-          
           <div className="card-body">
             <h5 className="card-title">{title ? title : "No Title Available"}</h5>
             <p className="card-text">{description ? description : "No Description Available"}</p>
-            <a
-              href={newsUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-sm btn-primary"
-            >
+            <a href={newsUrl} target="_blank" rel="noreferrer" className="btn btn-sm btn-dark">
               Read More
             </a>
           </div>
         </div>
       </div>
-    )
+    );
   }
 }
 
 export default NewsItem;
- 
